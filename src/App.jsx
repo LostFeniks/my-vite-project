@@ -1,5 +1,5 @@
 import React from 'react';
-import ShopItemFunc from './components/ShopItemFunc';
+import ShopItemClass from './components/ShopItemClass';
 
 const item = {
   brand: 'Tiger of Sweden',
@@ -8,7 +8,7 @@ const item = {
   descriptionFull: "Men's minimalistic overcoat in cotton-blend. Features a stand-up collar, concealed front closure and single back vent. Slim fit with clean, straight shape. Above-knee length.",
   price: 399,
   currency: '£',
-  image: '/item-blue.jpg'
+  image: '/item-blue.jpg'  // путь к картинке из папки public
 };
 
 function App() {
@@ -19,7 +19,7 @@ function App() {
         <div className='highlight-overlay'></div>
       </div>
       <div className="window">
-        <ShopItemFunc item={item} />
+        <ShopItemClass item={item} />
       </div>
     </div>
   );

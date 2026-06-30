@@ -93,13 +93,13 @@ body {
 .main-content {
   background: #ffffff;
   border-radius: 16px;
-  padding: 24px 28px;
+  padding: 28px 30px 24px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   position: relative;
   z-index: 1;
 }
 
-/* ===== КОНТЕЙНЕР ДЛЯ ИЗОБРАЖЕНИЯ И ИНФОРМАЦИИ ===== */
+/* ===== КОНТЕЙНЕР ДЛЯ ИЗОБРАЖЕНИЯ И ИНФОРМАЦИИ (FLEX) ===== */
 .product-wrapper {
   display: flex;
   gap: 30px;
@@ -108,8 +108,8 @@ body {
 
 /* ===== СТИЛИ ДЛЯ ИЗОБРАЖЕНИЯ ТОВАРА (СЛЕВА) ===== */
 .product-image {
-  flex: 0 0 280px;
-  width: 280px;
+  flex: 0 0 300px;
+  width: 300px;
   border-radius: 14px;
   overflow: hidden;
   background: #f0f2f5;
@@ -228,7 +228,7 @@ body {
 
 /* ===== АДАПТИВНАЯ ВЁРСТКА ===== */
 
-/* Для планшетов и маленьких экранов */
+/* Для планшетов и маленьких экранов (до 768px) */
 @media (max-width: 768px) {
   .container {
     width: 100%;
@@ -271,7 +271,7 @@ body {
   }
   
   .main-content {
-    padding: 20px 22px;
+    padding: 22px 24px 20px;
   }
 
   .product-info h1 {
@@ -288,7 +288,7 @@ body {
   }
 }
 
-/* Для мобильных телефонов */
+/* Для мобильных телефонов (до 480px) */
 @media (max-width: 480px) {
   body {
     padding: 12px;
@@ -334,7 +334,7 @@ body {
   }
   
   .main-content {
-    padding: 16px 16px 18px;
+    padding: 18px 18px 18px;
     border-radius: 14px;
   }
 
@@ -394,7 +394,7 @@ body {
   }
 }
 
-/* Для очень маленьких экранов */
+/* Для очень маленьких экранов (до 360px) */
 @media (max-width: 360px) {
   .container {
     border-radius: 12px;
