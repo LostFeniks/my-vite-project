@@ -1,0 +1,84 @@
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Зависимости
+node_modules
+dist
+dist-ssr
+*.local
+
+# Файлы сборки
+build
+.DS_Store
+*.pem
+
+# Файлы окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Кэш
+.cache
+.parcel-cache
+.next
+.nuxt
+.vuepress/dist
+.temp
+.cache-loader
+
+# Vite
+.vite
+vite.config.js.timestamp-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.workspace
+*.iml
+.project
+.classpath
+.settings/
+
+# Операционная система
+Thumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# React
+.eslintcache
+*.tsbuildinfo
+
+# Тесты
+coverage
+.nyc_output
+
+# Другое
+*.tgz
+*.gz
+*.rar
+*.zip
+*.tar
+*.7z
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Файлы пользовательских настроек
+*.user
+*.userosscache
+*.sln.docstates
